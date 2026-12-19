@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hoán Cải Xe Việt – Toàn Phát THT | Hoán cải xe tải, xe chuyên dùng, xe khách</title>
+<meta name="description" content="Công ty CP Đầu tư Toàn Phát THT: hơn 10 năm hoán cải xe tải gắn cẩu, thùng kín, thùng bạt, chở gia súc, xe cứu hộ, xe xi téc, sơ mi rơ moóc, cải tạo xe khách. Hotline/Zalo 0399 881 607, phục vụ 24/7.">
+<style>
+:root{--bg:#f7f6f3;--surface:#fff;--text:#1b1d21;--muted:#5b6068;--accent:#e8590c;--accent-text:#fff;--line:#e2e0da;--dark:#1b1d21;--dark-text:#f3f1ec;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#121316;--surface:#1c1e23;--text:#f1efea;--muted:#a3a7ae;--line:#2c2f36;--dark:#0b0c0e;color-scheme:dark}}
+html{scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo{font-weight:800;font-size:18px;letter-spacing:-.02em;color:var(--text);text-decoration:none}
+.logo span{color:var(--accent)}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+nav a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:500}
+nav a:hover{color:var(--text)}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-text);padding:12px 22px;border-radius:8px;font-weight:700;text-decoration:none}
+nav .btn{color:var(--accent-text);font-size:14px;padding:10px 18px}
+.btn.ghost{background:transparent;color:var(--dark-text);border:1.5px solid #ffffff55}
+.hero{background:var(--dark);color:var(--dark-text);padding:84px 0 72px;background-image:repeating-linear-gradient(135deg,#ffffff06 0 2px,transparent 2px 22px)}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+h1{font-size:clamp(32px,6vw,56px);line-height:1.1;letter-spacing:-.03em;margin:0 0 18px;max-width:780px}
+.hero p{font-size:18px;color:#cfccc4;max-width:620px;margin:0 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:flex;gap:36px;flex-wrap:wrap;margin-top:48px;padding-top:28px;border-top:1px solid #ffffff22}
+.stats b{display:block;font-size:30px;color:var(--accent)}
+.stats span{font-size:13px;color:#b5b2aa}
+section{padding:72px 0}
+h2{font-size:clamp(26px,4vw,36px);letter-spacing:-.02em;margin:0 0 10px}
+.lead{color:var(--muted);max-width:640px;margin:0 0 36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px}
+.card h3{margin:0 0 8px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.ico{font-size:28px;margin-bottom:10px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.step{counter-increment:s;border-left:3px solid var(--accent);padding:4px 0 4px 18px}
+.step::before{content:"0" counter(s);font-weight:800;color:var(--accent);font-size:14px}
+.step h3{margin:2px 0 6px;font-size:17px}
+.step p{margin:0;color:var(--muted);font-size:15px}
+.alt{background:var(--surface);border-block:1px solid var(--line)}
+details{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin-bottom:10px}
+summary{font-weight:600;cursor:pointer}
+details p{color:var(--muted);margin:10px 0 0}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.info p{margin:0 0 14px;color:var(--muted)}
+.info b{color:var(--text)}
+.links{display:grid;gap:12px}
+.links a{display:flex;align-items:center;gap:14px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px 18px;color:var(--text);text-decoration:none}
+.links a:hover{border-color:var(--accent)}
+.links small{display:block;color:var(--muted);font-size:13px}
+.links strong{font-size:17px}
+.links .i{font-size:26px}
+.float{position:fixed;right:16px;bottom:16px;z-index:6;display:flex;flex-direction:column;gap:10px}
+.float a{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;color:#fff;text-decoration:none;font-weight:800;font-size:13px;box-shadow:0 4px 14px #0004}
+.float .call{background:var(--accent);font-size:24px}
+.float .zalo{background:#0068ff}
+footer{background:var(--dark);color:#a9a69e;padding:28px 0;font-size:14px;text-align:center}
+@media(max-width:760px){nav ul{display:none}.contact{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#">HOÁN CẢI <span>XE VIỆT</span></a>
+<ul><li><a href="#dich-vu">Dịch vụ</a></li><li><a href="#quy-trinh">Quy trình</a></li><li><a href="#hoi-dap">Hỏi đáp</a></li><li><a href="#lien-he">Liên hệ</a></li></ul>
+<a class="btn" href="tel:0399881607">Gọi ngay</a>
+</nav></div></header>
+
+<div class="hero"><div class="wrap">
+<div class="tag">Công ty CP Đầu tư Toàn Phát THT</div>
+<h1>Hoán cải xe tải, xe chuyên dùng, xe khách đúng quy định.</h1>
+<p>Thiết kế, thi công và hoàn thiện hồ sơ đăng kiểm trọn gói. Hơn 10 năm kinh nghiệm, nhận xe và tư vấn 24/7.</p>
+<div class="cta"><a class="btn" href="tel:0399881607">Gọi 0399 881 607</a><a class="btn ghost" href="https://zalo.me/0399881607" target="_blank" rel="noopener">Nhắn Zalo</a></div>
+<div class="stats"><div><b>10+ năm</b><span>Kinh nghiệm trong nghề</span></div><div><b>24/7</b><span>Tiếp nhận và tư vấn</span></div><div><b>Trọn gói</b><span>Thiết kế, thi công, đăng kiểm</span></div></div>
+</div></div>
+
+<section id="dich-vu"><div class="wrap">
+<h2>Dịch vụ của chúng tôi</h2>
+<p class="lead">Mỗi chiếc xe được khảo sát và thiết kế riêng, bảo đảm an toàn kỹ thuật và hợp lệ khi đăng kiểm.</p>
+<div class="grid">
+<div class="card"><div class="ico">🏗️</div><h3>Xe tải gắn cẩu</h3><p>Hoán cải xe tải lắp cẩu, gia cố khung và chân chống phù hợp tải trọng cẩu.</p></div>
+<div class="card"><div class="ico">🚚</div><h3>Thùng kín, thùng bạt</h3><p>Đóng mới và cải tạo thùng kín, thùng mui bạt theo kích thước và nhu cầu chở hàng.</p></div>
+<div class="card"><div class="ico">🐄</div><h3>Thùng chở gia súc</h3><p>Thiết kế thùng nhiều tầng, thông thoáng, sàn chống trượt, dễ vệ sinh.</p></div>
+<div class="card"><div class="ico">🚛</div><h3>Xe kéo chở xe, cứu hộ</h3><p>Cải tạo xe chuyên dùng kéo, chở xe và cứu hộ giao thông.</p></div>
+<div class="card"><div class="ico">🛢️</div><h3>Xe xi téc</h3><p>Lắp đặt bồn xi téc và các loại xe chuyên dùng khác theo yêu cầu.</p></div>
+<div class="card"><div class="ico">🔗</div><h3>Sơ mi rơ moóc (SMRM)</h3><p>Cải tạo sơ mi rơ moóc: thay đổi kết cấu thùng, sàn, công năng sử dụng.</p></div>
+<div class="card"><div class="ico">🚌</div><h3>Cải tạo xe khách</h3><p>Cải tạo nội thất, thay đổi số chỗ ngồi và công năng xe khách.</p></div>
+</div></div></section>
+
+<section id="quy-trinh" class="alt"><div class="wrap">
+<h2>Quy trình làm việc</h2>
+<p class="lead">Bốn bước rõ ràng, minh bạch chi phí và tiến độ.</p>
+<div class="steps">
+<div class="step"><h3>Tư vấn và khảo sát</h3><p>Tiếp nhận nhu cầu, kiểm tra xe và báo giá sơ bộ.</p></div>
+<div class="step"><h3>Thiết kế, thẩm định</h3><p>Lập hồ sơ thiết kế và trình thẩm định theo quy định.</p></div>
+<div class="step"><h3>Thi công</h3><p>Gia công, lắp đặt theo bản vẽ đã duyệt, cập nhật tiến độ cho khách.</p></div>
+<div class="step"><h3>Nghiệm thu, bàn giao</h3><p>Kiểm định, hoàn tất giấy tờ cải tạo và bàn giao xe.</p></div>
+</div></div></section>
+
+<section id="hoi-dap"><div class="wrap">
+<h2>Câu hỏi thường gặp</h2><p class="lead">Những điều khách hàng hay hỏi trước khi hoán cải.</p>
+<details><summary>Hoán cải xe có cần đăng kiểm lại không?</summary><p>Có. Xe cải tạo phải được thẩm định thiết kế và kiểm định lại trước khi lưu hành. Chúng tôi hỗ trợ trọn gói hồ sơ này.</p></details>
+<details><summary>Thời gian hoàn thành mất bao lâu?</summary><p>Tùy mức độ cải tạo, thường từ vài ngày đến vài tuần. Thời gian cụ thể sẽ có sau khi khảo sát xe.</p></details>
+<details><summary>Chi phí được tính như thế nào?</summary><p>Báo giá theo hạng mục vật tư và nhân công, thống nhất trước khi thi công.</p></details>
+<details><summary>Tôi liên hệ ngoài giờ hành chính được không?</summary><p>Được. Chúng tôi tiếp nhận và tư vấn 24/7, kể cả cuối tuần.</p></details>
+</div></section>
+
+<section id="lien-he" class="alt"><div class="wrap contact">
+<div class="info"><h2>Liên hệ tư vấn, báo giá</h2>
+<p>Gọi điện hoặc nhắn Zalo để được tư vấn và báo giá miễn phí.</p>
+<p><b>Công ty Cổ phần Đầu tư Toàn Phát THT</b><br><b>Hotline / Zalo:</b> 0399 881 607<br><b>Email:</b> hoancaixeviet@gmail.com<br><b>Giờ làm việc:</b> 24/7</p></div>
+<div class="links">
+<a href="tel:0399881607"><span class="i">📞</span><span><small>Gọi điện</small><strong>0399 881 607</strong></span></a>
+<a href="https://zalo.me/0399881607" target="_blank" rel="noopener"><span class="i">💬</span><span><small>Nhắn Zalo</small><strong>0399 881 607</strong></span></a>
+<a href="mailto:hoancaixeviet@gmail.com"><span class="i">✉️</span><span><small>Gửi email</small><strong>hoancaixeviet@gmail.com</strong></span></a>
+</div>
+</div></section>
+
+<footer><div class="wrap">© 2026 Công ty Cổ phần Đầu tư Toàn Phát THT – Hoán Cải Xe Việt</div></footer>
+
+<div class="float">
+<a class="zalo" href="https://zalo.me/0399881607" target="_blank" rel="noopener" aria-label="Nhắn Zalo">Zalo</a>
+<a class="call" href="tel:0399881607" aria-label="Gọi điện">📞</a>
+</div>
+</body>
+</html>
