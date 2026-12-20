@@ -319,6 +319,11 @@ ul.check li::before{content:"";position:absolute;left:0;top:3px;width:18px;heigh
 @media(max-width:1000px){.ab-vals{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:860px){.ab-intro{grid-template-columns:1fr;gap:36px}.ab-sgrid{grid-template-columns:1fr 1fr}.ab-gal{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.ab-vals{grid-template-columns:1fr}.ab-gal{grid-template-columns:1fr 1fr;gap:10px}.ab-tile span{font-size:13px;padding:24px 10px 10px}.ab-photo{padding:0 0 22px 14px}.ab-badge{bottom:30px;padding:10px 14px}.ab-badge b{font-size:26px}.ab-badge2{right:6px}}
+.ferr{display:none;background:#fdecea;color:#7a1c12;border:1px solid #f3b8ae;border-radius:10px;padding:14px 18px;margin-top:16px;font-weight:600}
+.ferr.on{display:block}
+.form button.busy{opacity:.8;cursor:wait}
+.form button.busy::before{content:"";display:inline-block;width:14px;height:14px;margin-right:8px;vertical-align:-2px;border:2px solid #fff;border-right-color:transparent;border-radius:50%;animation:spin .7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
 /* ===== Chọn ngôn ngữ ===== */
 .lang{position:relative;flex:none}
 .lang-btn{display:flex;align-items:center;gap:6px;height:40px;padding:0 11px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--text);font:inherit;font-size:13px;font-weight:700;cursor:pointer;transition:border-color .2s}

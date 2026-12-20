@@ -9,7 +9,16 @@ if(mb&&menu){mb.onclick=function(){var o=menu.classList.toggle("open");mb.setAtt
 [].forEach.call(menu.querySelectorAll("a"),function(a){a.addEventListener("click",function(){menu.classList.remove("open");mb.setAttribute("aria-expanded","false");mb.textContent="\u2630"})})}
 var th=document.getElementById("thanks");
 if(th&&/[?&]da-gui=1/.test(location.search)){th.classList.add("on");track("generate_lead",{method:"form"})}
-var f=document.getElementById("frm");if(f)f.addEventListener("submit",function(){track("form_submit")});
+var f=document.getElementById("frm");
+if(f&&window.fetch&&window.FormData){f.addEventListener("submit",function(e){e.preventDefault();
+var btn=f.querySelector('button[type="submit"]'),old=btn.textContent,th=document.getElementById("thanks"),er=document.getElementById("ferr"),sd=document.getElementById("fsending");
+th.classList.remove("on");if(er)er.classList.remove("on");btn.disabled=true;btn.classList.add("busy");btn.textContent=sd?sd.textContent:"...";
+var data={};new FormData(f).forEach(function(v,k){data[k]=v});var c=window.AbortController?new AbortController():null,tm=setTimeout(function(){if(c)c.abort()},30000);
+track("form_submit");
+fetch(f.action.replace("formsubmit.co/","formsubmit.co/ajax/"),{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(data),signal:c?c.signal:undefined})
+.then(function(r){return r.json()}).then(function(d){if(String(d.success)==="true"){th.classList.add("on");f.reset();track("generate_lead",{method:"form"})}else{throw new Error("fail")}})
+.catch(function(){if(er)er.classList.add("on")})
+.then(function(){clearTimeout(tm);btn.disabled=false;btn.classList.remove("busy");btn.textContent=old;var tg=th.classList.contains("on")?th:er;if(tg)tg.scrollIntoView({behavior:"smooth",block:"center"})})})}
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a");if(!a)return;var h=a.getAttribute("href")||"";
 if(h.indexOf("tel:")===0)track("click_call");else if(h.indexOf("zalo.me")>-1)track("click_zalo");else if(h.indexOf("mailto:")===0)track("click_email")});
 });
