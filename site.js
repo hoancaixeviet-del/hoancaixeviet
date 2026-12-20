@@ -13,6 +13,13 @@ var f=document.getElementById("frm");if(f)f.addEventListener("submit",function()
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a");if(!a)return;var h=a.getAttribute("href")||"";
 if(h.indexOf("tel:")===0)track("click_call");else if(h.indexOf("zalo.me")>-1)track("click_zalo");else if(h.indexOf("mailto:")===0)track("click_email")});
 });
+/* Chọn ngôn ngữ */
+document.addEventListener("DOMContentLoaded",function(){
+var l=document.getElementById("lang"),b=document.getElementById("langbtn");if(!l||!b)return;
+b.addEventListener("click",function(e){e.stopPropagation();var o=l.classList.toggle("open");b.setAttribute("aria-expanded",o)});
+document.addEventListener("click",function(e){if(!l.contains(e.target)){l.classList.remove("open");b.setAttribute("aria-expanded","false")}});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){l.classList.remove("open");b.setAttribute("aria-expanded","false")}});
+});
 /* Hiệu ứng: các khối hiện dần khi cuộn tới */
 document.addEventListener("DOMContentLoaded",function(){
 if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
