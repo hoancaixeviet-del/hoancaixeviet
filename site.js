@@ -13,3 +13,10 @@ var f=document.getElementById("frm");if(f)f.addEventListener("submit",function()
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a");if(!a)return;var h=a.getAttribute("href")||"";
 if(h.indexOf("tel:")===0)track("click_call");else if(h.indexOf("zalo.me")>-1)track("click_zalo");else if(h.indexOf("mailto:")===0)track("click_email")});
 });
+/* Hiệu ứng: các khối hiện dần khi cuộn tới */
+document.addEventListener("DOMContentLoaded",function(){
+if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+var els=document.querySelectorAll(".card,.step,.box,.form,.focus,details,.ctabox,.rel li,.imgs img,.body h2,.map");
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var el=e.target;el.classList.add("in");io.unobserve(el);setTimeout(function(){el.classList.remove("rv","in");el.style.transitionDelay=""},1100)}})},{rootMargin:"0px 0px -8% 0px",threshold:.08});
+[].forEach.call(els,function(el){var p=el.parentNode,i=[].indexOf.call(p.children,el);el.style.transitionDelay=Math.min(i,5)*70+"ms";el.classList.add("rv");io.observe(el)});
+});
